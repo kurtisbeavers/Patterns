@@ -16,6 +16,8 @@ Things in the project I want to come back to and rework later.
 
 - [ ] Rework the homepage to have a unique composition and design
   - It should stand apart from the abstracted, templated directory pages rather than follow the same layout.
+- [ ] Relentlessly simplify the rules and principles
+  - They've gotten too complex, which works against the point of the project and its inspirations.
 
 ## Ideas / maybe
 
