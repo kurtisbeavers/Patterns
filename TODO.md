@@ -14,7 +14,8 @@ Things in the project I want to come back to and rework later.
 
 ## Backlog
 
-- [ ]
+- [ ] Rework the homepage to have a unique composition and design
+  - It should stand apart from the abstracted, templated directory pages rather than follow the same layout.
 
 ## Ideas / maybe
 
